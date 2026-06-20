@@ -1,0 +1,82 @@
+[
+  {
+    "cnpj": "12345678000101",
+    "explicacao": "Vigilância Sul Brasileira Ltda. obteve o score máximo (100.0) no segmento de Segurança/Vigilância: nenhum registro de sanção, situação cadastral ativa e os demais critérios de risco dentro do esperado para o setor."
+  },
+  {
+    "cnpj": "12345678000202",
+    "explicacao": "O score de Protege Brasil Segurança Patrimonial S.A. (65.0) foi reduzido principalmente pelo tema Reputação e Conduta, que zerou devido a: sanção ativa no CNEP por irregularidade em processo licitatório de contrato de vigilância. Os demais critérios avaliados permanecem dentro do esperado."
+  },
+  {
+    "cnpj": "12345678000303",
+    "explicacao": "Guarda Vip Serviços de Segurança Ltda. obteve o score máximo (100.0) no segmento de Segurança/Vigilância: nenhum registro de sanção, situação cadastral ativa e os demais critérios de risco dentro do esperado para o setor."
+  },
+  {
+    "cnpj": "12345678000404",
+    "explicacao": "O score de Centurion Vigilância Armada Ltda. (53.0) foi reduzido principalmente pelo tema Reputação e Conduta, que zerou devido a: suspensão temporária ativa no CEIS por descumprimento de cláusula contratual. Os demais critérios avaliados permanecem dentro do esperado."
+  },
+  {
+    "cnpj": "23456789000101",
+    "explicacao": "Limpa Tudo Facilities Ltda. obteve o score máximo (100.0) no segmento de Limpeza/Facilities: nenhum registro de sanção, situação cadastral ativa e os demais critérios de risco dentro do esperado para o setor."
+  },
+  {
+    "cnpj": "23456789000202",
+    "explicacao": "O score de Higilar Serviços de Conservação S.A. (87.5) foi levemente reduzido por um histórico de sanção já expirada — advertência expirada no CEIS por atraso na entrega de relatórios. Por não estar mais vigente, o impacto no score é parcial, refletindo o histórico sem penalizar como uma ocorrência ativa."
+  },
+  {
+    "cnpj": "23456789000303",
+    "explicacao": "Brilha Mais Facilities Ltda. obteve o score máximo (100.0) no segmento de Limpeza/Facilities: nenhum registro de sanção, situação cadastral ativa e os demais critérios de risco dentro do esperado para o setor."
+  },
+  {
+    "cnpj": "23456789000404",
+    "explicacao": "O score de CleanMax Facilities e Serviços Ltda. (75.0) foi reduzido principalmente pelo tema Reputação e Conduta, que zerou devido a: sanção ativa no CNEP por irregularidade trabalhista identificada em fiscalização. Os demais critérios avaliados permanecem dentro do esperado."
+  },
+  {
+    "cnpj": "34567890000101",
+    "explicacao": "TechFlow Soluções em TI S.A. obteve o score máximo (100.0) no segmento de TI/Software: nenhum registro de sanção, situação cadastral ativa e os demais critérios de risco dentro do esperado para o setor."
+  },
+  {
+    "cnpj": "34567890000202",
+    "explicacao": "O score de Nimbus Code Tecnologia Ltda. (87.5) foi levemente reduzido pelo critério de Porte e Estabilidade, sem ocorrências de sanção registradas."
+  },
+  {
+    "cnpj": "34567890000303",
+    "explicacao": "O score de DataCore Sistemas e Consultoria Ltda. (80.0) foi reduzido principalmente pelo tema Reputação e Conduta, que zerou devido a: impedimento de licitar ativo no CEIS por fraude em processo licitatório. Os demais critérios avaliados permanecem dentro do esperado."
+  },
+  {
+    "cnpj": "34567890000404",
+    "explicacao": "Vetor Digital Software House Ltda. obteve o score máximo (100.0) no segmento de TI/Software: nenhum registro de sanção, situação cadastral ativa e os demais critérios de risco dentro do esperado para o setor."
+  },
+  {
+    "cnpj": "45678901000101",
+    "explicacao": "Logmix Transportes e Distribuição Ltda. obteve o score máximo (100.0) no segmento de Logística/Transporte: nenhum registro de sanção, situação cadastral ativa e os demais critérios de risco dentro do esperado para o setor."
+  },
+  {
+    "cnpj": "45678901000202",
+    "explicacao": "O score de RotaCerta Logística Integrada S.A. (87.5) foi levemente reduzido por um histórico de sanção já expirada — multa expirada no CEIS por descumprimento de prazos contratuais. Por não estar mais vigente, o impacto no score é parcial, refletindo o histórico sem penalizar como uma ocorrência ativa."
+  },
+  {
+    "cnpj": "45678901000303",
+    "explicacao": "TransVia Cargas e Encomendas Ltda. obteve o score máximo (100.0) no segmento de Logística/Transporte: nenhum registro de sanção, situação cadastral ativa e os demais critérios de risco dentro do esperado para o setor."
+  },
+  {
+    "cnpj": "45678901000404",
+    "explicacao": "O score de Expresso Atlântico Logística Ltda. (50.0) foi fortemente reduzido por dois fatores combinados — Reputação e Conduta e Situação Legal — refletindo: sanção ativa no CNEP e situação cadastral BAIXADA."
+  },
+  {
+    "cnpj": "56789012000101",
+    "explicacao": "Cresce Consultoria Empresarial Ltda. obteve o score máximo (100.0) no segmento de Consultoria: nenhum registro de sanção, situação cadastral ativa e os demais critérios de risco dentro do esperado para o setor."
+  },
+  {
+    "cnpj": "56789012000202",
+    "explicacao": "Prisma Consultoria e Gestão S.A. obteve o score máximo (100.0) no segmento de Consultoria: nenhum registro de sanção, situação cadastral ativa e os demais critérios de risco dentro do esperado para o setor."
+  },
+  {
+    "cnpj": "56789012000303",
+    "explicacao": "O score de Avante Consultoria de Negócios Ltda. (85.0) foi levemente reduzido por um histórico de sanção já expirada — advertência expirada no CEIS por inconsistência em relatório técnico. Por não estar mais vigente, o impacto no score é parcial, refletindo o histórico sem penalizar como uma ocorrência ativa."
+  },
+  {
+    "cnpj": "56789012000404",
+    "explicacao": "O score de Horizonte Consultoria Estratégica Ltda. (70.0) foi reduzido principalmente pelo tema Reputação e Conduta, que zerou devido a: sanção ativa no CNEP por conflito de interesse não declarado. Os demais critérios avaliados permanecem dentro do esperado."
+  }
+]
